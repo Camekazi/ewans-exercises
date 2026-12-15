@@ -35,3 +35,6 @@ jobs:
         with:
           root: .
           css: false
+          # Inline <style> is still checked; the validator's CSS parser rejects
+          # valid modern CSS (env(), backdrop-filter, var() in gradients).
+          extra: "--ignore-re CSS:"
